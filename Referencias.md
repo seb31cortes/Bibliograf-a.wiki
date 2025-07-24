@@ -3,7 +3,7 @@
 [2] Escuela Politécnica de Ingeniería de Minas y Energía, Universidad de Cantabria. (s. f.). Sistemas cristalinos. En Exposición Lorenzo Pfersich. 
 https://web.unican.es/centros/minas/exposicion-lorenzo-pfersich/sistemas-cristalinos
 
-[3] Espino, G. (2015). Levitación magnética con superconductores. UBUScientia.
+[3] Instituto de Nanociencia y Materiales de Aragón (INMA). (s.f.). Levitación de superconductores. https://inma.unizar-csic.es/divulgacion/temas/levitacion-superconductores
 
 [4] Pattini, F. (2009). Growth of oxide thin films for energy devices. ResearchGate.
 
